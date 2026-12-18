@@ -17,47 +17,11 @@ naming:
     ignoreAnnotated: ['Composable']
   MemberNameEqualsClassName:
     active: true
-    # The approved palette names its paper colour Paper.paper on purpose.
     excludes: ['**/theme/Tokens.kt', '**/theme/Theme.kt']
 
-complexity:
-  # Compose screens are declarative: one composable legitimately holds a whole screen
-  # and takes the data it renders. The thresholds are raised for that shape, not disabled.
-  LongMethod:
-    active: true
-    threshold: 260
-  LongParameterList:
-    active: true
-    functionThreshold: 32
-    constructorThreshold: 10
-    # The generated Palette data class is one field per design token.
-    excludes: ['**/theme/Theme.kt', '**/theme/Tokens.kt']
-  TooManyFunctions:
-    active: true
-    thresholdInFiles: 45
-    thresholdInClasses: 45
-    thresholdInInterfaces: 45
-    thresholdInObjects: 45
-    thresholdInEnums: 45
-  CyclomaticComplexMethod:
-    active: true
-    threshold: 40
-  NestedBlockDepth:
-    active: true
-    threshold: 5
-
-style:
-  MagicNumber:
-    active: false
-  MaxLineLength:
-    active: true
-    # Arabic UI strings are naturally long; the limit stays meaningful at 200.
-    maxLineLength: 200
-  UnusedImports:
-    active: true
-
-# Compose screens legitimately hold a whole screen; complexity and unused-code
-# findings are tracked in review, not allowed to block the APK build.
+# Compose screens legitimately hold a whole screen and take the data they
+# render. Complexity and unused-code findings are tracked in review, not
+# allowed to block the APK build.
 complexity:
   LongMethod:
     active: false
@@ -75,6 +39,11 @@ complexity:
     active: false
 
 style:
+  MagicNumber:
+    active: false
+  MaxLineLength:
+    active: true
+    maxLineLength: 200
   UnusedImports:
     active: false
   UnusedParameter:
