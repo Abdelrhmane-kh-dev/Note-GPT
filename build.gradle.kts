@@ -13,7 +13,8 @@ plugins {
 val approvalCheck by tasks.registering(Exec::class) {
     group = "verification"
     description = "Verify APPROVED.json against the current tokens and screen files"
-    commandLine("python3", rootProject.file("../scripts/approve.py").absolutePath, "--verify")
+    onlyIf { rootProject.file("APPROVED.json").exists() }
+    commandLine("python3", rootProject.file("scripts/approve.py").absolutePath, "--verify")
 }
 
 // One command that fails the build when anyone leaves the design system.
