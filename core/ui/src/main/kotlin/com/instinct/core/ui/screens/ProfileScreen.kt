@@ -34,6 +34,8 @@ import com.instinct.core.ui.theme.Shadows
 import com.instinct.core.ui.theme.Sizes
 import com.instinct.core.ui.theme.Space
 import com.instinct.core.ui.theme.Type
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
 
 /**
  * الملف الشخصي: الصورة والاسم فوق، وتحتها صفوف حقيقية — الإعدادات، الاقتباسات، وعن الراوي.

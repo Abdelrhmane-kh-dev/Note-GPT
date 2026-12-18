@@ -53,6 +53,8 @@ import com.instinct.core.ui.theme.Paper
 import com.instinct.core.ui.theme.Space
 import com.instinct.core.ui.theme.Type
 import com.instinct.core.ui.theme.Motion
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
 
 /**
  * The shell: the theme, the controller, the navigation stack, the mini player that follows
