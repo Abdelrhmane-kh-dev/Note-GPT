@@ -1,0 +1,19 @@
+{
+  "schema": 2,
+  "phase": "2",
+  "phase_name": "المكوّنات والشاشات",
+  "design_version": "button-tree-v2",
+  "gate": {
+    "status": "not_run_locally",
+    "checked_at": "2026-12-18",
+    "tokens_hash": "",
+    "notes": "No Java/Android SDK locally; run GitHub Actions gate and assembleDebug."
+  },
+  "decisions": [
+    "BUTTON-TREE v2 governs current UI details",
+    "Prompt governs general prohibitions",
+    "Private repo and GitHub Actions chosen by user; repo creation/upload not done in this task"
+  ],
+  "last_verified_build": "NOT RUN LOCALLY - see BUILD-REPORT.md",
+  "next_single_action": "Create/select private GitHub repo, upload text including .binaries-b64, then run GitHub Actions"
+}

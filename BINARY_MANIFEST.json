@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "note": "binaries travel as base64 in .binaries-b64/; CI unpacks and verifies sha256",
+  "files": [
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/cover_1.png",
+      "bytes": 155942,
+      "sha256": "b6efdd1d0265dc79ad14bbf2c56b46d327e0440d9a25480af4f60bb7a4a2762e"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/cover_2.png",
+      "bytes": 134643,
+      "sha256": "590ee6ffb5c3db6cf68591e8a7a0810b00732e2d0c34b3238519c01cbcc3b0e8"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/cover_3.png",
+      "bytes": 150661,
+      "sha256": "83c56618579d976870b7d15c7baf48cac15e2bf6e47a80dbabed0b8a42c25309"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/cover_4.png",
+      "bytes": 118977,
+      "sha256": "62bd8e90a6a2d31a1a32c1577df0594b149e44aa641edba39fe90094b9ab2cc6"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/cover_5.png",
+      "bytes": 160934,
+      "sha256": "d23b3c6ccd7e3252af827b7d380e38076655bee27af1ab75c1102ae48acac216"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/cover_6.png",
+      "bytes": 140784,
+      "sha256": "62887611a0b0019da613b51c3ef455849daf519afb75f0cfdb5a5d5bf9c11492"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/cover_7.png",
+      "bytes": 151076,
+      "sha256": "54f2ccdf97b5a9952e0f623353dc76e7d2c210b572b1c749b1324a08d35076b7"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/cover_8.png",
+      "bytes": 131549,
+      "sha256": "e05fa063f631e0f8c4b3dc1103a17689f27edbbc290075a18b7d5726d0cde42f"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/cover_9.png",
+      "bytes": 142651,
+      "sha256": "6fd75fb66606e35ca993c089dfdfb22f525b57d4a2265628ee0194dc7adb03a4"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/cover_hayy.png",
+      "bytes": 151261,
+      "sha256": "09f54c8f9a21f98dae007e22ed206798359c8060b05c53206c88a9c23bd65fba"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/cover_kalila.png",
+      "bytes": 107314,
+      "sha256": "fd3eb922fd57f1948f63547f319d8fb869430b235931c9b9cf884331e5aed08c"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/cover_muqaddima.png",
+      "bytes": 147007,
+      "sha256": "de5fd86933c0278db7a1dc0ae06682a3c7c004ba149f23f5c7cb7a6e05b1932b"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/cover_tawq.png",
+      "bytes": 135391,
+      "sha256": "f98d6e2e8d9461863d674a63d5fd662a3585d9723a82fa22ce0f83f3b31138cb"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/hero_opt1.jpg",
+      "bytes": 580566,
+      "sha256": "ca68f90598e2bfe02710020f119b6d8947072489bb4d697b6b5e147b07ae6fd2"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/hero_opt2.jpg",
+      "bytes": 260205,
+      "sha256": "74d53b78316e7008d26862730d0df0123cd20120d6fe3f1debeac9ced47d8bf2"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/hero_opt3.jpg",
+      "bytes": 290910,
+      "sha256": "3b3cd876bf94ffe2f8d19bf644948942e21bb385eff51578b921226ada630777"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/ornament_medallion.png",
+      "bytes": 35158,
+      "sha256": "f41f6a17b26de5d09745f098c1ac3d6c34c470d7b0d5e25847dd4b5622ac1a1f"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/rawi_hero.png",
+      "bytes": 1327677,
+      "sha256": "c6c707f1a5baf560535ddb8d2434f0debdf8161b1217afb6ad2bf09f9e02d0fb"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/rawi_ill_1.png",
+      "bytes": 682117,
+      "sha256": "3a858a456967b812a1adc546743512849c4a325670a8e4dafeed058162ba31da"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/rawi_ill_2.png",
+      "bytes": 855688,
+      "sha256": "787ccff30b7cb65bda59853a58232d07b56eb647f5391dc2db5630cf776afde1"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/rawi_ill_3.png",
+      "bytes": 400213,
+      "sha256": "f76a71c4fe6eba8e19e28272316c34a83f70840586aca74318b12752ef3d2998"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/rawi_pattern_alhambra.png",
+      "bytes": 103252,
+      "sha256": "5acb1f8f3d35bdc46fef2d2b9af35d43e08fe6ddaef1b2961bf8b888d23201ac"
+    },
+    {
+      "path": "core/ui/src/main/res/drawable-nodpi/shelf_plank.png",
+      "bytes": 26749,
+      "sha256": "c3cedd456e26e53c3dc8a0ad0ff7a14a3ec24bee8c38407846b51905c89c0bf5"
+    },
+    {
+      "path": "core/ui/src/main/res/font/amiri_bold.ttf",
+      "bytes": 413480,
+      "sha256": "cfccb794268e7d573d857e6d6a67f89cf8a053e8ffd85dfa0c8ec1bb36fc4827"
+    },
+    {
+      "path": "core/ui/src/main/res/font/amiri_regular.ttf",
+      "bytes": 431116,
+      "sha256": "ab391c4147d054c48976e98322ad0eefe1427aa0e0502a12a4c75d80a70cfcd7"
+    },
+    {
+      "path": "core/ui/src/main/res/font/aref_ruqaa_regular.ttf",
+      "bytes": 110696,
+      "sha256": "ceb786d83ba92f35e96efcd8623c2858d288e0c543c8761ba35b1020989464f9"
+    },
+    {
+      "path": "core/ui/src/main/res/font/cairo_medium.ttf",
+      "bytes": 94484,
+      "sha256": "7560e24bb16a57b5085b1efe01956c4d6e7ae9cbf0efbc9767efa4738d8b965b"
+    },
+    {
+      "path": "core/ui/src/main/res/font/cairo_regular.ttf",
+      "bytes": 599548,
+      "sha256": "667c987182391c91f4e57a2f455b1794fb5e3ee6ca4ef3383e86bb690fa9c964"
+    },
+    {
+      "path": "core/ui/src/main/res/font/ibm_plex_sans_arabic_bold.ttf",
+      "bytes": 246992,
+      "sha256": "691e0c891a38637ae6bbdb69700f8042cb0724a137bee615068ffdb92244f61f"
+    },
+    {
+      "path": "core/ui/src/main/res/font/ibm_plex_sans_arabic_medium.ttf",
+      "bytes": 242100,
+      "sha256": "b8363ab9f733dfa4f8e96b8b2102c24b5cf4110fb96d1d3d9a9412f6fb49cf74"
+    },
+    {
+      "path": "core/ui/src/main/res/font/ibm_plex_sans_arabic_regular.ttf",
+      "bytes": 235924,
+      "sha256": "6f611412270a132bbac838da9259d4c68569b4175f3b3b8fa3fa36a30b56dab9"
+    },
+    {
+      "path": "core/ui/src/main/res/font/ibm_plex_sans_arabic_semibold.ttf",
+      "bytes": 244616,
+      "sha256": "597bd5502e5997be4414e4c9c88834b30ff3784250c84f20bce2b20e53ebd467"
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.jar",
+      "bytes": 49154,
+      "sha256": "621008afc4f5d59357fcf06ffa644dd5aade5e091bdc363742710445f73cdaf8"
+    }
+  ]
+}
