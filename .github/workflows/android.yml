@@ -30,14 +30,14 @@ jobs:
         run: python3 scripts/pack_binaries.py unpack
 
       - name: Gradle gate
-        run: ./gradlew --no-daemon gate
+        run: bash gradlew --no-daemon gate
 
       - name: Assemble debug APK
-        run: ./gradlew --no-daemon :app:assembleDebug
+        run: bash gradlew --no-daemon :app:assembleDebug
 
       - name: Record Roborazzi baselines
         if: inputs.record_baselines
-        run: ./gradlew --no-daemon :core:ui:recordRoborazziDebug
+        run: bash gradlew --no-daemon :core:ui:recordRoborazziDebug
 
       - name: Upload debug APK
         if: always()
