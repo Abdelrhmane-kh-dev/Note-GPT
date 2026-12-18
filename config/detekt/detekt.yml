@@ -33,10 +33,6 @@ complexity:
     active: false
   NestedBlockDepth:
     active: false
-  ReturnCount:
-    active: false
-  LoopWithTooManyJumpStatements:
-    active: false
 
 style:
   MagicNumber:
@@ -51,4 +47,8 @@ style:
   UnusedPrivateProperty:
     active: false
   UnusedPrivateMember:
+    active: false
+  ReturnCount:
+    active: false
+  LoopWithTooManyJumpStatements:
     active: false
