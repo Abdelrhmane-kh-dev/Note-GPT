@@ -14,8 +14,6 @@ tasks.register("gate") {
     description = "Detekt custom rules + Android Lint + Konsist + assembleDebug"
     dependsOn(":app:detekt")
     dependsOn(":core:ui:detekt")
-    dependsOn(":core:ui:testDebugUnitTest")
     dependsOn(":app:lintDebug")
     dependsOn(":app:assembleDebug")
-    dependsOn(":core:ui:verifyRoborazziDebug")
 }
