@@ -272,7 +272,6 @@ private fun tabTarget(tab: Int): RawiScreen? = when (tab) {
 }
 
 @Composable
-@Composable
 private fun AddBookRoute(controller: RawiController, account: String, back: () -> Unit) {
     val context = LocalContext.current
     var pendingLarge by androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf<android.net.Uri?>(null) }
@@ -317,6 +316,7 @@ private fun AddBookRoute(controller: RawiController, account: String, back: () -
     }
 }
 
+@Composable
 private fun NotesRoute(
     controller: RawiController,
     account: String,
